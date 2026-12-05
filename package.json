@@ -1,0 +1,35 @@
+{
+  "name": "jev-casebook",
+  "version": "1.0.0",
+  "description": "Eight business decision modules powered by the Jev decision model on OpenRouter.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/selftest.js",
+    "cases": "node scripts/run-cases.js",
+    "docs": "node scripts/build-docs.js",
+    "check": "node --check src/app.js && node --check src/modules.js && node --check server.js && node --check scripts/run-cases.js && node --check scripts/selftest.js && node --check scripts/build-docs.js"
+  },
+  "keywords": [
+    "jev",
+    "openrouter",
+    "decision-model",
+    "ai-agents",
+    "guardrails",
+    "triage",
+    "automation"
+  ],
+  "author": "Matin Shahin (https://github.com/MatinShahin)",
+  "homepage": "https://matinshahin.github.io/jev-casebook/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MatinShahin/jev-casebook.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MatinShahin/jev-casebook/issues"
+  }
+}

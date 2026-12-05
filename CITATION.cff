@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Jev Casebook: Business Decision Modules on the Jev Decision Model"
+type: software
+authors:
+  - family-names: Shahin
+    given-names: Matin
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/MatinShahin/jev-casebook"
+url: "https://matinshahin.github.io/jev-casebook/"
+keywords:
+  - decision model
+  - Jev
+  - OpenRouter
+  - AI agents
+  - guardrails
+  - business automation
