@@ -1,0 +1,26 @@
+name: Bug report
+description: Something in the app, server or scripts doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module
+      placeholder: e.g. refund-gate
+  - type: input
+    id: env
+    attributes:
+      label: Browser or Node version, and how you ran it
+      placeholder: e.g. Chrome 131, opened index.html directly
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or console output
+      description: Remove any API keys before pasting.
