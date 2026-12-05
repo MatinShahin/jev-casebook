@@ -1,0 +1,28 @@
+name: Module proposal
+description: Suggest a new business decision module
+labels: [module]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Module name
+      placeholder: e.g. KYC document review
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: The decision
+      description: What is decided, how often, and what each kind of mistake costs.
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions for Jev
+      description: The facts Jev should judge, one per line.
+  - type: textarea
+    id: actions
+    attributes:
+      label: Actions
+      description: What happens when Jev is confident, clearly negative, or unsure.
